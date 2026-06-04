@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/StartScreen.unity
+    guid: 548ea285a3f8955479a947cf46d677cc
+  - enabled: 1
+    path: Assets/Scenes/Set1Hole1.unity
+    guid: 2a9e163c5917c8744979c724f589ac9f
+  - enabled: 1
+    path: Assets/Scenes/Set1Hole2.unity
+    guid: b292243622ac43845a6e485ab26ca3eb
+  - enabled: 1
+    path: Assets/Scenes/Set1Hole3.unity
+    guid: 02ea543206e256947abe6e1205101867
+  - enabled: 1
+    path: Assets/Scenes/Set1Hole4.unity
+    guid: 868125f51c46e5246abb3922130d0da5
+  - enabled: 1
+    path: Assets/Scenes/Set1Hole5.unity
+    guid: 8a2a8eb76d993ed4ea4ceaebd5830690
+  - enabled: 1
+    path: Assets/Scenes/Set1Hole6.unity
+    guid: ba1d7cfb68469194096e491b7ca413e9
+  - enabled: 1
+    path: Assets/Scenes/EndScreen.unity
+    guid: 7d25f35b13d1240438d40d8944e76613
+  - enabled: 0
+    path: Assets/Scenes/SampleScene.unity
+    guid: 8c9cfa26abfee488c85f1582747f6a02
+  m_configObjects: {}
